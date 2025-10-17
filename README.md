@@ -86,7 +86,7 @@ Mi meta es aportar a una **minería más responsable y basada en evidencia**, do
 
 **Formación Académica**  
 - **Diploma en Gestión Ambiental**, Duoc UC
-- - **Magíster en Ingeniería Ambiental, mención Procesos**, PUCV  
+- **Magíster en Ingeniería Ambiental, mención Procesos**, PUCV  
 - **Ingeniería en Bioprocesos**, Pontificia Universidad Católica de Valparaíso  
 
 **Certificaciones Profesionales**  
